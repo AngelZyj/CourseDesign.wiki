@@ -19,7 +19,7 @@
 
 ## **Idea Proposal**
 
-•	Link
+•[Idea Proposal](http://pan.baidu.com/s/1hqxw8T2)
 
 ## **Product Backlog**
 
@@ -49,13 +49,13 @@
 
 •[Sprint 2](http://pan.baidu.com/s/1ntw60Sp)
 
-•Sprint 3
+•[Sprint 3](http://pan.baidu.com/s/1hqxw8T2)
 
 •…
 
 ## **Demo & Retrospectives**
 
-•Organized in inverse chronological order 
+•[Demo 1](http://pan.baidu.com/s/1hqxw8T2)
 
 
 ## **Testing**
