@@ -1,8 +1,4 @@
-# **App name：Music-Box**
-
-## **•Team ：LPers团队**
-
-## **•Team member**
+## **LPers团队**
 
 【Product Owner/Scrum Team】Mum   email:142155745@qq.com
 
@@ -18,8 +14,6 @@
 •[Idea Proposal](http://pan.baidu.com/s/1hqxw8T2)
 
 ## **Product Backlog**
-
-•Link to the issues labelled by ‘Product Backlog’
 
 **[Product Backlog](http://pan.baidu.com/s/1ntw60Sp)**
 
@@ -38,8 +32,6 @@
 •	We need to have access to all the content in one click!
 
 ## **Scrums**
-
-•Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 
 •[Sprint 1](http://pan.baidu.com/s/1ntw60Sp)
 
