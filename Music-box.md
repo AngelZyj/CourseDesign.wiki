@@ -45,35 +45,28 @@
 
 •Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 
-•Sprint 1
+•[Sprint 1](http://pan.baidu.com/s/1ntw60Sp)
 
-•	Spring 2
+•[Sprint 2](http://pan.baidu.com/s/1ntw60Sp)
 
-•	Sprint 3
+•Sprint 3
 
-•	…
+•…
 
 ## **Demo & Retrospectives**
 
-•	Organized in inverse chronological order 
+•Organized in inverse chronological order 
 
-•	Demo & Retrospectives 3
-
-•	Demo & Retrospectives 2
-
-•	Demo & Retrospectives 1
-
-•	…
 
 ## **Testing**
 
-•	Link to bug reports organized by sprint
+•Link to bug reports organized by sprint
 
-o	Sprint 1
+oSprint 1
 
-o	Sprint 2
+oSprint 2
 
-o	Sprint 2
+oSprint 2
 
 o	…
 
@@ -91,23 +84,7 @@ Calendar
 
 Tools
 
-•List of tools for the project organized by Project Management, Technical and Communications tools
+•QQ , github
 
-•List all the tools
-Eclipse、ADT、Android SDK、github、git for windows
+•Eclipse、ADT、Android SDK、github、git for windows
 
-NB: 
-
-•The organization of the wiki is important
-
-•The English is important
-
-•The form is important. It must be easy for the reader to go through all the material
-
-•Create pages if necessary to make the documentation easier to read
-
-•Please do not use long urls. Use short urls
-
-•The organization of the wiki can be changed but all the components must be available
-
-•The size of the images on the wiki must be adapted
