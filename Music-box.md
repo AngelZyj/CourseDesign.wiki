@@ -23,14 +23,6 @@
 
 由一个模式切换选择界面为主页，并且在主页的右上角提供设置的入口。其中提供各个模式的接口，通过左右切换选择相应的模式，进入单人模式或者双人模式之后为音乐选择列表，并提供游戏速度选择功能，进入幼教模式则提供多种幼教形式（即数字、字母、图片、颜色等）进行选择开始。
 
-## **Content**
-
-•	Link to the content (questionnaire, pictures, links etc…)
-
-•	This may be in GitHub issues and labelled as Content
-
-•	We need to have access to all the content in one click!
-
 ## **Scrums**
 
 •[Sprint 1](http://pan.baidu.com/s/1ntw60Sp)
@@ -48,29 +40,14 @@
 
 ## **Testing**
 
-•Link to bug reports organized by sprint
+o[Sprint 1](http://pan.baidu.com/s/1qWP7exA)
 
-oSprint 1
+o[Sprint 2](http://pan.baidu.com/s/1qWP7exA)
 
-oSprint 2
+o[Sprint 3](http://pan.baidu.com/s/1qWP7exA)
 
-oSprint 2
 
-o	…
-
-•Reports on testing
-
-## **Process description**
-
-•Reflection on the process used during the project (to be done at the end of the semester)
-Communications
-
-•Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-Calendar 
-
-•Link
-
-Tools
+## **Tools**
 
 •QQ , github
 
