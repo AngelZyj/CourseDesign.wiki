@@ -2,9 +2,9 @@
 
 【Product Owner/Scrum Team】Mum   email:142155745@qq.com
 
-【Scrum Master/Scrum Team】Daughter email:120749688@qq.com
-
 【Scrum Master/Scrum Team】Dad email:1349086654@qq.com
+
+【Scrum Team】Daughter email:120749688@qq.com
               
 ## **Short description of the app**
     Music-Box是以时下热门游戏”别踩白块儿”为主要创意来源，结合自身具有特色模式的音乐手游。当前市场上的音游基本都是以单人模式为基调进行开发，本App在原有的传统模式上打造了两个极具特色的新模式——双人模式、幼教模式。双人模式打破了传统的单人单机的形式，改用双人单机的形式，极大地增强了这款游戏的趣味性和竞技性。幼教模式则是为低龄儿童量身定制的极教育与娱乐于一身的模式，多种模式结合，让这款游戏具有更高的可玩性。
