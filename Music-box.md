@@ -11,16 +11,15 @@
 
 ## **Idea Proposal**
 
-•[Idea Proposal](http://pan.baidu.com/s/1hqxw8T2)
+•[Idea Proposal](http://pan.baidu.com/s/1qWP7exA)
 
 ## **Product Backlog**
 
-**[Product Backlog](http://pan.baidu.com/s/1ntw60Sp)**
+**[Product Backlog](http://pan.baidu.com/s/1qWP7exA)**
 
 ## Architecture &Design
 
     Music-Box的主题是以音乐为中心，并且添加了有趣的幼教模式，其整体框架如下：
-
 由一个模式切换选择界面为主页，并且在主页的右上角提供设置的入口。其中提供各个模式的接口，通过左右切换选择相应的模式，进入单人模式或者双人模式之后为音乐选择列表，并提供游戏速度选择功能，进入幼教模式则提供多种幼教形式（即数字、字母、图片、颜色等）进行选择开始。
 
 ## **Scrums**
@@ -31,12 +30,13 @@
 
 •[Sprint 3](http://pan.baidu.com/s/1hqxw8T2)
 
-•…
+•[Sprint 4](http://pan.baidu.com/s/1qWP7exA)
 
 ## **Demo & Retrospectives**
 
-•[Demo 1](http://pan.baidu.com/s/1hqxw8T2)
+•[Demo 1](http://pan.baidu.com/s/1qWP7exA)
 
+•[Demo 2](http://pan.baidu.com/s/1qWP7exA)
 
 ## **Testing**
 
@@ -46,6 +46,9 @@ o[Sprint 2](http://pan.baidu.com/s/1qWP7exA)
 
 o[Sprint 3](http://pan.baidu.com/s/1qWP7exA)
 
+## **SoftwareProcessReflection**
+
+o[SoftwareProcessReflection](http://pan.baidu.com/s/1qWP7exA)
 
 ## **Tools**
 
